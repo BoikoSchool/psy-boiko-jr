@@ -1,0 +1,14 @@
+project_id = "urimxpedknwsqjzdopud"
+
+[auth]
+# Час дії OTP в секундах (600 секунд = 10 хвилин)
+otp_expiry = 600
+
+[functions.delete-assessment]
+verify_jwt = true
+
+[functions.analyze-drawing]
+verify_jwt = true
+
+[functions.generate-recommendations]
+verify_jwt = true
